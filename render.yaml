@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: sehatsetu-24x7
+    runtime: docker
+    region: singapore
+    plan: free
+    healthCheckPath: /api/health
+    autoDeploy: true
