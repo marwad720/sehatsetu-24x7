@@ -1,10 +1,13 @@
 {
   "name": "rapidcare-ambulance-pwa",
-  "version": "1.0.0",
-  "description": "Mobile-first PWA for 24/7 Highway & Night Ambulance SOS (with offline SMS/GPS fallback), anti-union transparent bookings, pre-discharge scheduling, empty-return leg matching, and medical equipment rental.",
+  "version": "1.1.0",
+  "description": "SehatSetu 24/7 — Smart Ambulance, Offline Highway SOS, Hospital Pre-Discharge, Empty-Return Matching, Medical Equipment Rental & Dual SQLite/PostgreSQL Database.",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
+  },
+  "dependencies": {
+    "pg": "^8.13.1"
   },
   "engines": {
     "node": ">=22.5.0"
